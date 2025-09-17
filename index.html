@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <script src="script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="flex h-dvh w-full justify-center items-center font-mono flex-col justify-center items-center gap-6">
+    <h1 class="lg:text-6xl text-4xl font-extrabold">Counter</h1>
+    <div id="counter" class="bg-stone-200 p-10 rounded-lg shadow-xl flex flex-col justify-center items-center gap-10">
+        <div id="number" class="lg:text-8xl text-6xl font-extralight">0</div>
+        <div id="controls" class="flex justify-center items-center gap-6 sm:flex-row flex-col">
+            <button id="increase" class="bg-sky-600 p-4 text-white rounded-lg shadow-xl lg:text-xl sm:text-lg text-sm cursor-pointer transition duration-150 ease-in-out hover:border-4 border-black active:scale-75 sm:w-auto w-full">Increment</button>
+            <button id="reset" class="bg-sky-600 p-4 text-white rounded-lg shadow-xl lg:text-xl sm:text-lg text-sm cursor-pointer transition duration-150 ease-in-out hover:border-4 border-black active:scale-75 sm:w-auto w-full">Reset</button>
+            <button id="decrease" class="bg-sky-600 p-4 text-white rounded-lg shadow-xl lg:text-xl sm:text-lg text-sm cursor-pointer transition duration-150 ease-in-out hover:border-4 border-black active:scale-75 sm:w-auto w-full">Decrement</button>
+        </div>
+    </div>
+</body>
+</html>
